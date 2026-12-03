@@ -8,11 +8,10 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class DemoApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(DemoApplication.class, args);
+		ApplicationContext context = SpringApplication.run(DemoApplication.class, args);
 
 		System.out.println("hello world");
 
-        BeanFactory context = null;
         Employee emp = context.getBean(Employee.class);
 		emp.code();
 
